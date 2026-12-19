@@ -7,7 +7,7 @@
   <meta name="description" content="Portfolio of Fardin Ahmed — MSc in Artificial Intelligence at UPC. Building production RAG systems, LangGraph agents, computer vision, deep learning, and PDDL planning solutions." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -17,20 +17,22 @@
   <header class="navbar">
     <div class="container nav-inner">
       <a href="#top" class="brand">
-        <span class="brand-dot"></span>
-        <span>fardin<span class="accent">.ai</span></span>
+        <span>fardin.ai</span>
       </a>
-      <nav class="nav-links" aria-label="Primary">
+      <nav id="primary-navigation" class="nav-links" aria-label="Primary">
         <a href="#projects">Projects</a>
         <a href="#skills">AI Stack</a>
         <a href="#education">Education</a>
         <a href="#contact">Contact</a>
       </nav>
+      <button id="menu-toggle" class="icon-btn menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation">
+        <span aria-hidden="true">☰</span>
+      </button>
       <div class="nav-actions">
         <button id="theme-toggle" class="icon-btn" aria-label="Toggle light/dark theme" title="Toggle theme">
           <span class="theme-icon">☀</span>
         </button>
-        <a href="Fardin_Ahmed_CV.pdf" target="_blank" rel="noopener" class="btn btn-sm btn-primary">Download CV</a>
+        <a href="Fardin_Ahmed_CV.pdf" target="_blank" rel="noopener" class="btn btn-sm btn-nav-cv">Download CV</a>
       </div>
     </div>
   </header>
@@ -52,7 +54,7 @@
         rigorous experimentation with production-ready engineering.
       </p>
       <div class="hero-cta">
-        <a href="#projects" class="btn btn-primary">Explore AI Projects</a>
+        <a href="#projects" class="btn btn-primary btn-explore">Explore AI Projects</a>
         <a href="Fardin_Ahmed_CV.pdf" target="_blank" rel="noopener" class="btn btn-outline">View 1-Page CV (PDF)</a>
         <a href="https://github.com/fardinAhmed285" target="_blank" rel="noopener" class="btn btn-ghost">GitHub &nearr;</a>
         <a href="https://www.linkedin.com/in/fardinahmed4074" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn &nearr;</a>
@@ -293,8 +295,9 @@
           </p>
         </div>
         <div class="contact-actions">
-          <button id="copy-email-btn" class="btn btn-primary" data-email="ahmedfardin285@gmail.com">
-            Copy Email: ahmedfardin285@gmail.com
+          <button id="copy-email-btn" class="btn btn-copy-email" data-email="ahmedfardin285@gmail.com" aria-label="Copy email address">
+            <span class="copy-email-address">ahmedfardin285@gmail.com</span>
+            <span class="copy-feedback" aria-live="polite">Copy</span>
           </button>
           <a href="Fardin_Ahmed_CV.pdf" target="_blank" rel="noopener" class="btn btn-outline">Download CV (PDF)</a>
           <a href="https://github.com/fardinAhmed285" target="_blank" rel="noopener" class="btn btn-ghost">GitHub</a>
