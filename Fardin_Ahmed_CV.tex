@@ -1,0 +1,55 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=0.7in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{xcolor}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{microtype}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\definecolor{accent}{HTML}{174C70}
+\titleformat{\section}{\large\bfseries\color{accent}}{}{0pt}{}[\vspace{1pt}\color{accent}\titlerule]
+\titlespacing*{\section}{0pt}{11pt}{5pt}
+\setlist[itemize]{leftmargin=12pt,itemsep=0pt,topsep=1pt,parsep=0pt}
+\newcommand{\project}[3]{\par\vspace{4pt}\textbf{#1} \hfill {\small\href{#3}{GitHub}}\\[1pt]{\small\textit{#2}}\\[1pt]}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Fardin Ahmed}\\[2pt]
+Barcelona, Spain $\vert$ \href{mailto:ahmedfardin285@gmail.com}{ahmedfardin285@gmail.com} $\vert$ \href{https://fardinAhmed285.github.io}{fardinAhmed285.github.io}\\
+\href{https://github.com/fardinAhmed285}{github.com/fardinAhmed285} $\vert$ \href{https://www.linkedin.com/in/fardinahmed4074}{linkedin.com/in/fardinahmed4074}
+\end{center}
+\vspace{0pt}
+\section{Profile}
+MSc in Artificial Intelligence candidate at Universitat Politècnica de Catalunya (UPC) with a First Class Honours BSc in Computer Science. Hands-on experience engineering production RAG microservices, multi-step LangGraph agents, deep learning pipelines (PyTorch, TensorFlow), computer vision systems, and PDDL automated planning models. Seeking AI Engineering or ML Research roles to build reliable, scalable intelligent systems.
+\section{Education}
+\textbf{MSc in Artificial Intelligence (MAI)} \hfill 2026--2028 (Expected)\\
+Universitat Politècnica de Catalunya (UPC) \hfill Barcelona, Spain\\[-1pt]
+\textbf{BSc (Hons) in Computer Science --- First Class Honours} \hfill 2021--2024\\
+University of Westminster \hfill London, United Kingdom
+\section{Languages}
+\textbf{English:} C1, \textbf{Spanish:} B1
+\section{Technical Skills}
+\textbf{Languages:} Python, SQL, JavaScript, R, C\#\\
+\textbf{ML \& Deep Learning:} PyTorch, TensorFlow, Keras, Scikit-learn, OpenCV, scikit-image, CNNs, RNNs, Transformers, Transfer Learning, PPO (Unity ML-Agents)\\
+\textbf{GenAI \& Agentic Systems:} LangGraph, LangChain, RAG, Qdrant, Ollama, Qwen, Nomic Embeddings, Firecrawl, Pydantic, Prompt Engineering, Tool Calling\\
+\textbf{Backend, Web \& Data:} FastAPI, Inngest, Streamlit, PostgreSQL, MongoDB, Firebase, React.js, Node.js, Express.js, NumPy, Pandas, SciPy, Librosa\\
+\textbf{DevOps \& Classical AI:} Docker, Railway, Git, GitHub Actions, PDDL, Fast Downward, VAL Plan Validator, Genetic Algorithms (DEAP)
+\section{Selected Projects}
+\project{Production RAG System}{Python, FastAPI, LangGraph, Inngest, Qdrant, Ollama (Qwen3.5), Nomic}{https://github.com/fardinAhmed285/RAGprodAPP}
+Engineered a production-oriented RAG pipeline with FastAPI microservices and Qdrant vector indexing for low-latency semantic search. Built asynchronous document ingestion and embedding with Inngest and Nomic, paired with local Ollama inference.
+\project{Developer Tools AI Research Agent}{Python, LangGraph, LangChain, Firecrawl, OpenRouter, Pydantic}{https://github.com/fardinAhmed285/AI-Agent}
+Architected a multi-step agent for web discovery, tool-specific extraction, and structured comparison; used Firecrawl and Pydantic schemas for reliable typed recommendations.
+\project{CNN Architectures Comparison Study (MAMe Dataset)}{Python, PyTorch, EfficientNet-B0, Computer Vision}{https://github.com/fardinAhmed285/cnn-architectures-comparison-study}
+Benchmarked standard CNN, Inception-Residual CNN, and fine-tuned EfficientNet-B0 on 29-class artwork classification. Achieved 87.03\% test accuracy (13,626 / 15,657 images).
+\project{Computer Vision Forensics Application}{Python, OpenCV, scikit-image, PyTorch, LFW}{https://github.com/fardinAhmed285/CV-MAI-2026-27-ForensicsApp}
+Designed a collaborative digital forensics toolkit for image manipulation, template matching, and automated classification; explored Eigenfaces recognition on the Labeled Faces in the Wild dataset.
+\project{Speech Keyword Spotting with 1D CNNs}{Python, TensorFlow, Keras, Librosa}{https://github.com/fardinAhmed285/Speech-Recognition-Using-CNN}
+Built a Google Speech Commands classifier (30 words) with resampling, dropout, and early stopping. Achieved 86\% test accuracy and 0.87 macro precision.
+
+\end{document}
+
+
+
