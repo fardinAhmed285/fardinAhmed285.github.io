@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fardin Ahmed — AI Engineer &amp; ML Researcher</title>
+  <meta name="description" content="Portfolio of Fardin Ahmed — MSc in Artificial Intelligence at UPC. Building production RAG systems, LangGraph agents, computer vision, deep learning, and PDDL planning solutions." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="neural-canvas" aria-hidden="true"></canvas>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot"></span>
+        <span>fardin<span class="accent">.ai</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#projects">Projects</a>
+        <a href="#skills">AI Stack</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="icon-btn" aria-label="Toggle light/dark theme" title="Toggle theme">
+          <span class="theme-icon">☀</span>
+        </button>
+        <a href="Fardin_Ahmed_CV.pdf" target="_blank" rel="noopener" class="btn btn-sm btn-primary">Download CV</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero container">
+      <div class="hero-badge">
+        <span class="pulse"></span>
+        MSc Artificial Intelligence @ UPC · Barcelona, Spain
+      </div>
+      <h1 class="hero-title">
+        Fardin Ahmed<br />
+        <span class="gradient-text">AI Engineer &amp; ML Researcher</span>
+      </h1>
+      <p class="hero-subtitle">
+        I design and ship intelligent systems across <strong>Generative AI &amp; Multi-Agent Workflows</strong>,
+        <strong>Deep Learning &amp; Computer Vision</strong>, and <strong>Automated Planning</strong>—combining
+        rigorous experimentation with production-ready engineering.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">Explore AI Projects</a>
+        <a href="Fardin_Ahmed_CV.pdf" target="_blank" rel="noopener" class="btn btn-outline">View 1-Page CV (PDF)</a>
+        <a href="https://github.com/fardinAhmed285" target="_blank" rel="noopener" class="btn btn-ghost">GitHub &nearr;</a>
+        <a href="https://www.linkedin.com/in/fardinahmed4074" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn &nearr;</a>
+      </div>
+
+      <div class="metrics-strip">
+        <div class="metric-card">
+          <div class="metric-value">87.03%</div>
+          <div class="metric-label">EfficientNet-B0 Test Acc (29-Class MAMe CV)</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value">86.0%</div>
+          <div class="metric-label">1D CNN Keyword Spotting (30-Class Audio)</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value">1st Class</div>
+          <div class="metric-label">BSc (Hons) Computer Science · Westminster</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-value">MSc AI</div>
+          <div class="metric-label">Universitat Politècnica de Catalunya</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Selected Work</p>
+          <h2>AI, ML, Deep Learning &amp; CV Projects</h2>
+        </div>
+        <div class="filter-bar" role="tablist" aria-label="Filter projects by domain">
+          <button class="filter-btn active" data-filter="all">All (8)</button>
+          <button class="filter-btn" data-filter="genai">GenAI &amp; Agents</button>
+          <button class="filter-btn" data-filter="cvdl">CV &amp; Deep Learning</button>
+          <button class="filter-btn" data-filter="planning">Planning &amp; RL</button>
+        </div>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card" data-category="genai">
+          <div class="card-top">
+            <span class="domain-tag genai">GenAI &amp; RAG</span>
+            <a href="https://github.com/fardinAhmed285/RAGprodAPP" target="_blank" rel="noopener" class="repo-link">GitHub &nearr;</a>
+          </div>
+          <h3>Production RAG System</h3>
+          <p>
+            End-to-end Retrieval-Augmented Generation pipeline built with FastAPI microservices,
+            Qdrant vector indexing, asynchronous Inngest ingestion queues, Nomic embeddings, and local Ollama (Qwen3.5) inference.
+          </p>
+          <div class="tech-tags">
+            <span>FastAPI</span><span>LangGraph</span><span>Qdrant</span><span>Inngest</span><span>Ollama</span><span>Qwen3.5</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="genai">
+          <div class="card-top">
+            <span class="domain-tag genai">Agentic AI</span>
+            <a href="https://github.com/fardinAhmed285/AI-Agent" target="_blank" rel="noopener" class="repo-link">GitHub &nearr;</a>
+          </div>
+          <h3>Developer Tools AI Research Agent</h3>
+          <p>
+            Multi-step autonomous research agent orchestrated with LangGraph and LangChain. Discovers developer tools on the web,
+            extracts official documentation via Firecrawl, and outputs Pydantic-validated recommendations.
+          </p>
+          <div class="tech-tags">
+            <span>LangGraph</span><span>LangChain</span><span>Firecrawl</span><span>Pydantic</span><span>OpenRouter</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="cvdl">
+          <div class="card-top">
+            <span class="domain-tag cvdl">Computer Vision</span>
+            <a href="https://github.com/fardinAhmed285/cnn-architectures-comparison-study" target="_blank" rel="noopener" class="repo-link">GitHub &nearr;</a>
+          </div>
+          <h3>CNN Architectures Study (MAMe)</h3>
+          <p>
+            Empirical PyTorch benchmark comparing a 6-block Standard CNN, a custom Inception-Residual CNN, and fine-tuned
+            EfficientNet-B0 across 29 artwork medium classes—achieving <strong>87.03% test accuracy</strong> (13,626 / 15,657 images).
+          </p>
+          <div class="tech-tags">
+            <span>PyTorch</span><span>EfficientNet-B0</span><span>Inception-ResNet</span><span>Transfer Learning</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="cvdl">
+          <div class="card-top">
+            <span class="domain-tag cvdl">Computer Vision</span>
+            <a href="https://github.com/fardinAhmed285/CV-MAI-2026-27-ForensicsApp" target="_blank" rel="noopener" class="repo-link">GitHub &nearr;</a>
+          </div>
+          <h3>Computer Vision Forensics App</h3>
+          <p>
+            Collaborative digital forensics toolkit featuring image manipulation pipelines, template matching,
+            and Eigenfaces biometric facial recognition experiments on the Labeled Faces in the Wild (LFW) dataset.
+          </p>
+          <div class="tech-tags">
+            <span>OpenCV</span><span>scikit-image</span><span>PyTorch</span><span>Eigenfaces</span><span>LFW</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="cvdl">
+          <div class="card-top">
+            <span class="domain-tag cvdl">Audio &amp; DL</span>
+            <a href="https://github.com/fardinAhmed285/Speech-Recognition-Using-CNN" target="_blank" rel="noopener" class="repo-link">GitHub &nearr;</a>
+          </div>
+          <h3>Speech Keyword Spotting (1D CNN)</h3>
+          <p>
+            Deep learning keyword-spotting classifier trained on Google Speech Commands (30 spoken-word classes)
+            with waveform resampling, dropout, and early stopping—achieving <strong>86% test accuracy</strong> (0.87 macro precision).
+          </p>
+          <div class="tech-tags">
+            <span>TensorFlow</span><span>Keras</span><span>1D CNN</span><span>Librosa</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="cvdl">
+          <div class="card-top">
+            <span class="domain-tag cvdl">Full-Stack ML</span>
+            <a href="https://github.com/fardinAhmed285/HandWrittenDigitRecognizer" target="_blank" rel="noopener" class="repo-link">GitHub &nearr;</a>
+          </div>
+          <h3>Handwritten Digit Recognizer App</h3>
+          <p>
+            Deployed PyTorch CNN digit classifier (0–9) with an interactive Streamlit drawing canvas,
+            confidence scoring, PostgreSQL user-feedback logging, Docker Compose setup, and Railway cloud hosting.
+          </p>
+          <div class="tech-tags">
+            <span>PyTorch</span><span>Streamlit</span><span>PostgreSQL</span><span>Docker</span><span>Railway</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="planning">
+          <div class="card-top">
+            <span class="domain-tag planning">Automated Planning</span>
+            <a href="https://github.com/fardinAhmed285/smart-city-drone-pddl" target="_blank" rel="noopener" class="repo-link">GitHub &nearr;</a>
+          </div>
+          <h3>Smart City Drone Planning (PDDL)</h3>
+          <p>
+            Symbolic AI planning for multi-drone emergency delivery under battery constraints. Compares full vs.
+            incremental recharge domains across scaled instances using Fast Downward and VAL plan validation.
+          </p>
+          <div class="tech-tags">
+            <span>PDDL</span><span>Fast Downward</span><span>VAL Validator</span><span>Heuristic Search</span>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="planning">
+          <div class="card-top">
+            <span class="domain-tag planning">Reinforcement Learning</span>
+            <a href="https://github.com/fardinAhmed285/flappy-bird-rl" target="_blank" rel="noopener" class="repo-link">GitHub &nearr;</a>
+          </div>
+          <h3>Autonomous Flappy Bird (PPO RL)</h3>
+          <p>
+            2D autonomous agent trained via Proximal Policy Optimization (PPO) in Unity ML-Agents 4.1.0 with
+            a custom 7-D observation space, reward shaping, and exported ONNX inference.
+          </p>
+          <div class="tech-tags">
+            <span>PPO</span><span>Unity ML-Agents</span><span>ONNX</span><span>Reward Engineering</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- AI Stack / Skills -->
+    <section id="skills" class="section container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Capabilities</p>
+          <h2>Core AI &amp; Engineering Stack</h2>
+        </div>
+      </div>
+
+      <div class="pillars-grid">
+        <div class="pillar-card">
+          <h3>Generative AI &amp; Agents</h3>
+          <p>Multi-step agent orchestration, production RAG pipelines, vector indexing, structured outputs, and local LLM serving.</p>
+          <div class="tech-tags">
+            <span>LangGraph</span><span>LangChain</span><span>Qdrant</span><span>Ollama</span><span>Qwen</span><span>Nomic</span><span>Firecrawl</span><span>Pydantic</span>
+          </div>
+        </div>
+        <div class="pillar-card">
+          <h3>Deep Learning &amp; Vision</h3>
+          <p>Custom CNN/RNN architectures, transfer learning, fine-grained classification, audio keyword spotting, and classical CV.</p>
+          <div class="tech-tags">
+            <span>PyTorch</span><span>TensorFlow</span><span>Keras</span><span>OpenCV</span><span>scikit-image</span><span>Scikit-learn</span><span>Librosa</span>
+          </div>
+        </div>
+        <div class="pillar-card">
+          <h3>AI Backend &amp; MLOps</h3>
+          <p>Async microservices, task queues, database-backed feedback loops, containerization, and cloud deployment.</p>
+          <div class="tech-tags">
+            <span>Python</span><span>FastAPI</span><span>Inngest</span><span>Streamlit</span><span>PostgreSQL</span><span>MongoDB</span><span>Docker</span><span>Railway</span>
+          </div>
+        </div>
+        <div class="pillar-card">
+          <h3>Planning, RL &amp; Optimization</h3>
+          <p>Symbolic domain modeling, heuristic search, reinforcement learning, and evolutionary optimization.</p>
+          <div class="tech-tags">
+            <span>PDDL</span><span>Fast Downward</span><span>VAL</span><span>PPO</span><span>ML-Agents</span><span>DEAP</span><span>Genetic Algorithms</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Academic Background</p>
+          <h2>Education</h2>
+        </div>
+      </div>
+
+      <div class="edu-grid">
+        <div class="edu-card">
+          <div class="edu-meta">2026 – 2028 (Expected) · Barcelona, Spain</div>
+          <h3>MSc in Artificial Intelligence (MAI)</h3>
+          <p class="edu-org">Universitat Politècnica de Catalunya (UPC)</p>
+          <p class="edu-desc">Graduate specialization in machine learning, computer vision, autonomous planning, and intelligent systems research.</p>
+        </div>
+        <div class="edu-card">
+          <div class="edu-meta">2021 – 2024 · London, United Kingdom</div>
+          <h3>BSc (Hons) in Computer Science — First Class Honours</h3>
+          <p class="edu-org">University of Westminster</p>
+          <p class="edu-desc">Graduated with First Class Honours, building strong foundations in algorithms, software engineering, databases, and AI.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section container">
+      <div class="contact-box">
+        <div>
+          <p class="eyebrow">Get In Touch</p>
+          <h2>Open to AI Engineering &amp; ML Research Opportunities</h2>
+          <p class="contact-sub">
+            Based in Barcelona, Spain. Feel free to reach out for internships, research collaborations, or AI engineering roles.
+          </p>
+        </div>
+        <div class="contact-actions">
+          <button id="copy-email-btn" class="btn btn-primary" data-email="ahmedfardin285@gmail.com">
+            Copy Email: ahmedfardin285@gmail.com
+          </button>
+          <a href="Fardin_Ahmed_CV.pdf" target="_blank" rel="noopener" class="btn btn-outline">Download CV (PDF)</a>
+          <a href="https://github.com/fardinAhmed285" target="_blank" rel="noopener" class="btn btn-ghost">GitHub</a>
+          <a href="https://www.linkedin.com/in/fardinahmed4074" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <span>&copy; <span id="year"></span> Fardin Ahmed</span>
+    <span>Built for fast recruiter review · Hosted on GitHub Pages</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
